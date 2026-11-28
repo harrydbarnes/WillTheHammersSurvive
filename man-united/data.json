@@ -1,0 +1,1483 @@
+{
+  "updated": "2026-11-28T17:00:00Z",
+  "source": "Premier League table and fixtures",
+  "teams": [
+    {
+      "name": "Arsenal",
+      "played": 11,
+      "gd": 10,
+      "gf": 17,
+      "points": 28
+    },
+    {
+      "name": "Brighton",
+      "played": 11,
+      "gd": 17,
+      "gf": 26,
+      "points": 22
+    },
+    {
+      "name": "Man City",
+      "played": 11,
+      "gd": 8,
+      "gf": 22,
+      "points": 22
+    },
+    {
+      "name": "Liverpool",
+      "played": 11,
+      "gd": 8,
+      "gf": 18,
+      "points": 21
+    },
+    {
+      "name": "Brentford",
+      "played": 12,
+      "gd": 13,
+      "gf": 24,
+      "points": 20
+    },
+    {
+      "name": "Leeds",
+      "played": 12,
+      "gd": 8,
+      "gf": 17,
+      "points": 20
+    },
+    {
+      "name": "Bournemouth",
+      "played": 11,
+      "gd": 4,
+      "gf": 18,
+      "points": 18
+    },
+    {
+      "name": "Chelsea",
+      "played": 12,
+      "gd": -1,
+      "gf": 22,
+      "points": 16
+    },
+    {
+      "name": "Everton",
+      "played": 11,
+      "gd": -2,
+      "gf": 12,
+      "points": 16
+    },
+    {
+      "name": "Spurs",
+      "played": 11,
+      "gd": 1,
+      "gf": 12,
+      "points": 15
+    },
+    {
+      "name": "Hull",
+      "played": 11,
+      "gd": 2,
+      "gf": 13,
+      "points": 14
+    },
+    {
+      "name": "Aston Villa",
+      "played": 11,
+      "gd": -3,
+      "gf": 14,
+      "points": 14
+    },
+    {
+      "name": "Newcastle",
+      "played": 11,
+      "gd": -3,
+      "gf": 15,
+      "points": 13
+    },
+    {
+      "name": "Nott'm Forest",
+      "played": 12,
+      "gd": -5,
+      "gf": 12,
+      "points": 12
+    },
+    {
+      "name": "Coventry",
+      "played": 12,
+      "gd": -11,
+      "gf": 13,
+      "points": 12
+    },
+    {
+      "name": "Fulham",
+      "played": 11,
+      "gd": -2,
+      "gf": 11,
+      "points": 11
+    },
+    {
+      "name": "Ipswich",
+      "played": 11,
+      "gd": -7,
+      "gf": 15,
+      "points": 11
+    },
+    {
+      "name": "Sunderland",
+      "played": 11,
+      "gd": -9,
+      "gf": 8,
+      "points": 9
+    },
+    {
+      "name": "Man Utd",
+      "played": 12,
+      "gd": -13,
+      "gf": 14,
+      "points": 8
+    },
+    {
+      "name": "Crystal Palace",
+      "played": 11,
+      "gd": -15,
+      "gf": 12,
+      "points": 7
+    }
+  ],
+  "fixtures": [
+    {
+      "date": "Saturday 28 November",
+      "home": "Ipswich",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Sunday 29 November",
+      "home": "Everton",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Sunday 29 November",
+      "home": "Brighton",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Sunday 29 November",
+      "home": "Crystal Palace",
+      "away": "Hull"
+    },
+    {
+      "date": "Sunday 29 November",
+      "home": "Fulham",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Sunday 29 November",
+      "home": "Sunderland",
+      "away": "Spurs"
+    },
+    {
+      "date": "Sunday 29 November",
+      "home": "Arsenal",
+      "away": "Man City"
+    },
+    {
+      "date": "Tuesday 1 December",
+      "home": "Coventry",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Chelsea",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Hull",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Liverpool",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Man City",
+      "away": "Leeds"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Bournemouth",
+      "away": "Brighton"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Aston Villa",
+      "away": "Everton"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Brentford",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Wednesday 2 December",
+      "home": "Newcastle",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Thursday 3 December",
+      "home": "Spurs",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Chelsea",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Aston Villa",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Bournemouth",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Man Utd",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Leeds",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Nott'm Forest",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 5 December",
+      "home": "Brentford",
+      "away": "Man City"
+    },
+    {
+      "date": "Sunday 6 December",
+      "home": "Everton",
+      "away": "Fulham"
+    },
+    {
+      "date": "Sunday 6 December",
+      "home": "Newcastle",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Sunday 6 December",
+      "home": "Spurs",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 12 December",
+      "home": "Fulham",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 12 December",
+      "home": "Ipswich",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 12 December",
+      "home": "Liverpool",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 12 December",
+      "home": "Man City",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Sunday 13 December",
+      "home": "Arsenal",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Sunday 13 December",
+      "home": "Brighton",
+      "away": "Everton"
+    },
+    {
+      "date": "Sunday 13 December",
+      "home": "Sunderland",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Sunday 13 December",
+      "home": "Coventry",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Sunday 13 December",
+      "home": "Crystal Palace",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Monday 14 December",
+      "home": "Hull",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 19 December",
+      "home": "Brentford",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 19 December",
+      "home": "Bournemouth",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 19 December",
+      "home": "Leeds",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 19 December",
+      "home": "Man City",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 19 December",
+      "home": "Nott'm Forest",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 19 December",
+      "home": "Liverpool",
+      "away": "Spurs"
+    },
+    {
+      "date": "Sunday 20 December",
+      "home": "Brighton",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Sunday 20 December",
+      "home": "Sunderland",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Sunday 20 December",
+      "home": "Arsenal",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Monday 21 December",
+      "home": "Chelsea",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Aston Villa",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Everton",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Fulham",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Ipswich",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Spurs",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Hull",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 26 December",
+      "home": "Newcastle",
+      "away": "Man City"
+    },
+    {
+      "date": "Sunday 27 December",
+      "home": "Coventry",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Sunday 27 December",
+      "home": "Man Utd",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Sunday 27 December",
+      "home": "Crystal Palace",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Tuesday 29 December",
+      "home": "Hull",
+      "away": "Leeds"
+    },
+    {
+      "date": "Tuesday 29 December",
+      "home": "Spurs",
+      "away": "Brighton"
+    },
+    {
+      "date": "Tuesday 29 December",
+      "home": "Everton",
+      "away": "Man City"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Coventry",
+      "away": "Brentford"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Crystal Palace",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Fulham",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Man Utd",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Newcastle",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Aston Villa",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Wednesday 30 December",
+      "home": "Ipswich",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Friday 1 January 2027",
+      "home": "Leeds",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Brighton",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Arsenal",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Brentford",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Liverpool",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Nott'm Forest",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Sunderland",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 2 January 2027",
+      "home": "Bournemouth",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Sunday 3 January 2027",
+      "home": "Chelsea",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Sunday 3 January 2027",
+      "home": "Man City",
+      "away": "Spurs"
+    },
+    {
+      "date": "Tuesday 5 January 2027",
+      "home": "Arsenal",
+      "away": "Brentford"
+    },
+    {
+      "date": "Tuesday 5 January 2027",
+      "home": "Brighton",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Tuesday 5 January 2027",
+      "home": "Everton",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Tuesday 5 January 2027",
+      "home": "Nott'm Forest",
+      "away": "Hull"
+    },
+    {
+      "date": "Tuesday 5 January 2027",
+      "home": "Sunderland",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Wednesday 6 January 2027",
+      "home": "Crystal Palace",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Wednesday 6 January 2027",
+      "home": "Fulham",
+      "away": "Spurs"
+    },
+    {
+      "date": "Wednesday 6 January 2027",
+      "home": "Ipswich",
+      "away": "Coventry"
+    },
+    {
+      "date": "Wednesday 6 January 2027",
+      "home": "Leeds",
+      "away": "Man City"
+    },
+    {
+      "date": "Thursday 7 January 2027",
+      "home": "Man Utd",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Coventry",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Chelsea",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Hull",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Liverpool",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Man City",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Newcastle",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 16 January",
+      "home": "Aston Villa",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Sunday 17 January",
+      "home": "Bournemouth",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Sunday 17 January",
+      "home": "Spurs",
+      "away": "Leeds"
+    },
+    {
+      "date": "Monday 18 January",
+      "home": "Brentford",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 23 January",
+      "home": "Fulham",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 23 January",
+      "home": "Ipswich",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 23 January",
+      "home": "Arsenal",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 23 January",
+      "home": "Brighton",
+      "away": "Man City"
+    },
+    {
+      "date": "Sunday 24 January",
+      "home": "Crystal Palace",
+      "away": "Spurs"
+    },
+    {
+      "date": "Sunday 24 January",
+      "home": "Everton",
+      "away": "Brentford"
+    },
+    {
+      "date": "Sunday 24 January",
+      "home": "Nott'm Forest",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Sunday 24 January",
+      "home": "Sunderland",
+      "away": "Coventry"
+    },
+    {
+      "date": "Sunday 24 January",
+      "home": "Man Utd",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Monday 25 January",
+      "home": "Leeds",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 30 January",
+      "home": "Liverpool",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 30 January",
+      "home": "Aston Villa",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 30 January",
+      "home": "Newcastle",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 30 January",
+      "home": "Chelsea",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Sunday 31 January",
+      "home": "Bournemouth",
+      "away": "Fulham"
+    },
+    {
+      "date": "Sunday 31 January",
+      "home": "Coventry",
+      "away": "Leeds"
+    },
+    {
+      "date": "Sunday 31 January",
+      "home": "Hull",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Sunday 31 January",
+      "home": "Spurs",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Sunday 31 January",
+      "home": "Man City",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Monday 1 February",
+      "home": "Brentford",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Arsenal",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Brighton",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Crystal Palace",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Everton",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Fulham",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Ipswich",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Leeds",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Man Utd",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Nott'm Forest",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 6 February",
+      "home": "Sunderland",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Aston Villa",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Coventry",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Crystal Palace",
+      "away": "Brentford"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Everton",
+      "away": "Leeds"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Fulham",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Hull",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Ipswich",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Man Utd",
+      "away": "Brighton"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Newcastle",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Wednesday 10 February",
+      "home": "Spurs",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Bournemouth",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Arsenal",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Brentford",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Brighton",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Chelsea",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Leeds",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Liverpool",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Man City",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Nott'm Forest",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 20 February",
+      "home": "Sunderland",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Aston Villa",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Coventry",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Crystal Palace",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Everton",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Fulham",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Hull",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Ipswich",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Man Utd",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Newcastle",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 27 February",
+      "home": "Spurs",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Bournemouth",
+      "away": "Spurs"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Arsenal",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Brentford",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Brighton",
+      "away": "Fulham"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Chelsea",
+      "away": "Coventry"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Leeds",
+      "away": "Hull"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Liverpool",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Man City",
+      "away": "Everton"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Nott'm Forest",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Wednesday 3 March",
+      "home": "Sunderland",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Bournemouth",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Aston Villa",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Chelsea",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Coventry",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Crystal Palace",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Leeds",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Liverpool",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Man Utd",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Sunderland",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 13 March",
+      "home": "Spurs",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Arsenal",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Brentford",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Brighton",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Everton",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Fulham",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Hull",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Ipswich",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Man City",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Newcastle",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 20 March",
+      "home": "Nott'm Forest",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Bournemouth",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Aston Villa",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Chelsea",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Coventry",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Crystal Palace",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Leeds",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Liverpool",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Man Utd",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Sunderland",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 10 April",
+      "home": "Spurs",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Arsenal",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Brentford",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Brighton",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Everton",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Fulham",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Hull",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Ipswich",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Man City",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Newcastle",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 17 April",
+      "home": "Nott'm Forest",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Bournemouth",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Aston Villa",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Brentford",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Chelsea",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Everton",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Leeds",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Man Utd",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Newcastle",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Nott'm Forest",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 24 April",
+      "home": "Spurs",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Arsenal",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Brighton",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Coventry",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Crystal Palace",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Fulham",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Hull",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Ipswich",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Liverpool",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Man City",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 1 May",
+      "home": "Sunderland",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Bournemouth",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Brentford",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Brighton",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Everton",
+      "away": "Hull"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Fulham",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Leeds",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Man City",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Newcastle",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Nott'm Forest",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 8 May",
+      "home": "Spurs",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Arsenal",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Aston Villa",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Chelsea",
+      "away": "Everton"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Coventry",
+      "away": "Spurs"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Crystal Palace",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Hull",
+      "away": "Fulham"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Ipswich",
+      "away": "Man City"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Liverpool",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Man Utd",
+      "away": "Leeds"
+    },
+    {
+      "date": "Saturday 15 May",
+      "home": "Sunderland",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Bournemouth",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Brentford",
+      "away": "Hull"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Brighton",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Everton",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Fulham",
+      "away": "Coventry"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Leeds",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Man City",
+      "away": "Aston Villa"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Newcastle",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Nott'm Forest",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Sunday 23 May",
+      "home": "Spurs",
+      "away": "Man Utd"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Arsenal",
+      "away": "Brighton"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Aston Villa",
+      "away": "Spurs"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Chelsea",
+      "away": "Brentford"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Coventry",
+      "away": "Nott'm Forest"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Crystal Palace",
+      "away": "Leeds"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Hull",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Ipswich",
+      "away": "Everton"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Liverpool",
+      "away": "Bournemouth"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Man Utd",
+      "away": "Fulham"
+    },
+    {
+      "date": "Sunday 30 May",
+      "home": "Sunderland",
+      "away": "Man City"
+    }
+  ]
+}
