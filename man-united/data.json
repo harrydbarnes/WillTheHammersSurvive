@@ -1,481 +1,446 @@
 {
-  "updated": "2026-11-28T17:00:00Z",
-  "source": "Premier League table and fixtures",
+  "updated": "2026-12-02T06:35:18.399166+00:00",
+  "source": "Open Matchday",
   "teams": [
     {
       "name": "Arsenal",
-      "played": 11,
+      "played": 12,
+      "points": 29,
       "gd": 10,
-      "gf": 17,
-      "points": 28
-    },
-    {
-      "name": "Brighton",
-      "played": 11,
-      "gd": 17,
-      "gf": 26,
-      "points": 22
+      "gf": 19
     },
     {
       "name": "Man City",
-      "played": 11,
+      "played": 12,
+      "points": 23,
       "gd": 8,
-      "gf": 22,
-      "points": 22
+      "gf": 24
+    },
+    {
+      "name": "Brighton",
+      "played": 12,
+      "points": 22,
+      "gd": 16,
+      "gf": 26
     },
     {
       "name": "Liverpool",
-      "played": 11,
+      "played": 12,
+      "points": 22,
       "gd": 8,
-      "gf": 18,
-      "points": 21
+      "gf": 19
+    },
+    {
+      "name": "Bournemouth",
+      "played": 12,
+      "points": 21,
+      "gd": 5,
+      "gf": 20
     },
     {
       "name": "Brentford",
       "played": 12,
+      "points": 20,
       "gd": 13,
-      "gf": 24,
-      "points": 20
+      "gf": 24
     },
     {
       "name": "Leeds",
       "played": 12,
+      "points": 20,
       "gd": 8,
-      "gf": 17,
-      "points": 20
+      "gf": 17
     },
     {
-      "name": "Bournemouth",
-      "played": 11,
-      "gd": 4,
-      "gf": 18,
-      "points": 18
+      "name": "Spurs",
+      "played": 12,
+      "points": 18,
+      "gd": 3,
+      "gf": 14
+    },
+    {
+      "name": "Hull",
+      "played": 12,
+      "points": 17,
+      "gd": 3,
+      "gf": 16
+    },
+    {
+      "name": "Everton",
+      "played": 12,
+      "points": 17,
+      "gd": -2,
+      "gf": 13
     },
     {
       "name": "Chelsea",
       "played": 12,
+      "points": 16,
       "gd": -1,
-      "gf": 22,
-      "points": 16
-    },
-    {
-      "name": "Everton",
-      "played": 11,
-      "gd": -2,
-      "gf": 12,
-      "points": 16
-    },
-    {
-      "name": "Spurs",
-      "played": 11,
-      "gd": 1,
-      "gf": 12,
-      "points": 15
-    },
-    {
-      "name": "Hull",
-      "played": 11,
-      "gd": 2,
-      "gf": 13,
-      "points": 14
-    },
-    {
-      "name": "Aston Villa",
-      "played": 11,
-      "gd": -3,
-      "gf": 14,
-      "points": 14
+      "gf": 22
     },
     {
       "name": "Newcastle",
-      "played": 11,
+      "played": 12,
+      "points": 16,
+      "gd": -2,
+      "gf": 16
+    },
+    {
+      "name": "Aston Villa",
+      "played": 12,
+      "points": 15,
       "gd": -3,
-      "gf": 15,
-      "points": 13
+      "gf": 16
     },
     {
       "name": "Nott'm Forest",
       "played": 12,
+      "points": 12,
       "gd": -5,
-      "gf": 12,
-      "points": 12
+      "gf": 12
+    },
+    {
+      "name": "Ipswich",
+      "played": 12,
+      "points": 12,
+      "gd": -7,
+      "gf": 17
     },
     {
       "name": "Coventry",
       "played": 12,
+      "points": 12,
       "gd": -11,
-      "gf": 13,
-      "points": 12
+      "gf": 13
     },
     {
       "name": "Fulham",
-      "played": 11,
-      "gd": -2,
-      "gf": 11,
-      "points": 11
-    },
-    {
-      "name": "Ipswich",
-      "played": 11,
-      "gd": -7,
-      "gf": 15,
-      "points": 11
+      "played": 12,
+      "points": 11,
+      "gd": -3,
+      "gf": 12
     },
     {
       "name": "Sunderland",
-      "played": 11,
-      "gd": -9,
-      "gf": 8,
-      "points": 9
+      "played": 12,
+      "points": 9,
+      "gd": -11,
+      "gf": 8
     },
     {
       "name": "Man Utd",
       "played": 12,
+      "points": 8,
       "gd": -13,
-      "gf": 14,
-      "points": 8
+      "gf": 14
     },
     {
       "name": "Crystal Palace",
-      "played": 11,
-      "gd": -15,
-      "gf": 12,
-      "points": 7
+      "played": 12,
+      "points": 7,
+      "gd": -16,
+      "gf": 14
     }
   ],
   "fixtures": [
     {
-      "date": "Saturday 28 November",
-      "home": "Ipswich",
-      "away": "Aston Villa"
-    },
-    {
-      "date": "Sunday 29 November",
-      "home": "Everton",
-      "away": "Liverpool"
-    },
-    {
-      "date": "Sunday 29 November",
-      "home": "Brighton",
-      "away": "Newcastle"
-    },
-    {
-      "date": "Sunday 29 November",
-      "home": "Crystal Palace",
-      "away": "Hull"
-    },
-    {
-      "date": "Sunday 29 November",
-      "home": "Fulham",
-      "away": "Bournemouth"
-    },
-    {
-      "date": "Sunday 29 November",
-      "home": "Sunderland",
-      "away": "Spurs"
-    },
-    {
-      "date": "Sunday 29 November",
-      "home": "Arsenal",
-      "away": "Man City"
-    },
-    {
-      "date": "Tuesday 1 December",
+      "date": "Tuesday 1 December 2026",
       "home": "Coventry",
       "away": "Ipswich"
     },
     {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
       "home": "Chelsea",
       "away": "Crystal Palace"
     },
     {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
       "home": "Hull",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
       "home": "Liverpool",
       "away": "Sunderland"
     },
     {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
       "home": "Man City",
       "away": "Leeds"
     },
     {
-      "date": "Wednesday 2 December",
-      "home": "Bournemouth",
-      "away": "Brighton"
-    },
-    {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
       "home": "Aston Villa",
       "away": "Everton"
     },
     {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
+      "home": "Bournemouth",
+      "away": "Brighton"
+    },
+    {
+      "date": "Wednesday 2 December 2026",
       "home": "Brentford",
       "away": "Arsenal"
     },
     {
-      "date": "Wednesday 2 December",
+      "date": "Wednesday 2 December 2026",
       "home": "Newcastle",
       "away": "Man Utd"
     },
     {
-      "date": "Thursday 3 December",
+      "date": "Thursday 3 December 2026",
       "home": "Spurs",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 5 December",
+      "date": "Saturday 5 December 2026",
       "home": "Chelsea",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 5 December",
+      "date": "Saturday 5 December 2026",
       "home": "Aston Villa",
       "away": "Crystal Palace"
     },
     {
-      "date": "Saturday 5 December",
+      "date": "Saturday 5 December 2026",
       "home": "Bournemouth",
       "away": "Hull"
     },
     {
-      "date": "Saturday 5 December",
-      "home": "Man Utd",
-      "away": "Coventry"
-    },
-    {
-      "date": "Saturday 5 December",
+      "date": "Saturday 5 December 2026",
       "home": "Leeds",
       "away": "Ipswich"
     },
     {
-      "date": "Saturday 5 December",
+      "date": "Saturday 5 December 2026",
+      "home": "Man Utd",
+      "away": "Coventry"
+    },
+    {
+      "date": "Saturday 5 December 2026",
       "home": "Nott'm Forest",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 5 December",
+      "date": "Saturday 5 December 2026",
       "home": "Brentford",
       "away": "Man City"
     },
     {
-      "date": "Sunday 6 December",
+      "date": "Sunday 6 December 2026",
       "home": "Everton",
       "away": "Fulham"
     },
     {
-      "date": "Sunday 6 December",
+      "date": "Sunday 6 December 2026",
       "home": "Newcastle",
       "away": "Sunderland"
     },
     {
-      "date": "Sunday 6 December",
+      "date": "Sunday 6 December 2026",
       "home": "Spurs",
       "away": "Arsenal"
     },
     {
-      "date": "Saturday 12 December",
+      "date": "Saturday 12 December 2026",
       "home": "Fulham",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 12 December",
+      "date": "Saturday 12 December 2026",
       "home": "Ipswich",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 12 December",
+      "date": "Saturday 12 December 2026",
       "home": "Liverpool",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 12 December",
+      "date": "Saturday 12 December 2026",
       "home": "Man City",
       "away": "Chelsea"
     },
     {
-      "date": "Sunday 13 December",
+      "date": "Sunday 13 December 2026",
       "home": "Arsenal",
       "away": "Bournemouth"
     },
     {
-      "date": "Sunday 13 December",
+      "date": "Sunday 13 December 2026",
       "home": "Brighton",
       "away": "Everton"
     },
     {
-      "date": "Sunday 13 December",
+      "date": "Sunday 13 December 2026",
       "home": "Sunderland",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Sunday 13 December",
+      "date": "Sunday 13 December 2026",
       "home": "Coventry",
       "away": "Aston Villa"
     },
     {
-      "date": "Sunday 13 December",
+      "date": "Sunday 13 December 2026",
       "home": "Crystal Palace",
       "away": "Man Utd"
     },
     {
-      "date": "Monday 14 December",
+      "date": "Monday 14 December 2026",
       "home": "Hull",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 19 December",
+      "date": "Saturday 19 December 2026",
       "home": "Brentford",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 19 December",
+      "date": "Saturday 19 December 2026",
       "home": "Bournemouth",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 19 December",
+      "date": "Saturday 19 December 2026",
       "home": "Leeds",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 19 December",
+      "date": "Saturday 19 December 2026",
       "home": "Man City",
       "away": "Hull"
     },
     {
-      "date": "Saturday 19 December",
-      "home": "Nott'm Forest",
-      "away": "Everton"
-    },
-    {
-      "date": "Saturday 19 December",
+      "date": "Saturday 19 December 2026",
       "home": "Liverpool",
       "away": "Spurs"
     },
     {
-      "date": "Sunday 20 December",
+      "date": "Sunday 20 December 2026",
       "home": "Brighton",
       "away": "Ipswich"
     },
     {
-      "date": "Sunday 20 December",
+      "date": "Sunday 20 December 2026",
+      "home": "Nott'm Forest",
+      "away": "Everton"
+    },
+    {
+      "date": "Sunday 20 December 2026",
       "home": "Sunderland",
       "away": "Crystal Palace"
     },
     {
-      "date": "Sunday 20 December",
+      "date": "Sunday 20 December 2026",
       "home": "Arsenal",
       "away": "Man Utd"
     },
     {
-      "date": "Monday 21 December",
+      "date": "Monday 21 December 2026",
       "home": "Chelsea",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Aston Villa",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Everton",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Fulham",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Ipswich",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Spurs",
       "away": "Bournemouth"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Hull",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 26 December",
+      "date": "Saturday 26 December 2026",
       "home": "Newcastle",
       "away": "Man City"
     },
     {
-      "date": "Sunday 27 December",
+      "date": "Sunday 27 December 2026",
       "home": "Coventry",
       "away": "Chelsea"
     },
     {
-      "date": "Sunday 27 December",
+      "date": "Sunday 27 December 2026",
       "home": "Man Utd",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Sunday 27 December",
+      "date": "Sunday 27 December 2026",
       "home": "Crystal Palace",
       "away": "Arsenal"
     },
     {
-      "date": "Tuesday 29 December",
+      "date": "Tuesday 29 December 2026",
       "home": "Hull",
       "away": "Leeds"
     },
     {
-      "date": "Tuesday 29 December",
+      "date": "Tuesday 29 December 2026",
       "home": "Spurs",
       "away": "Brighton"
     },
     {
-      "date": "Tuesday 29 December",
+      "date": "Tuesday 29 December 2026",
       "home": "Everton",
       "away": "Man City"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Coventry",
       "away": "Brentford"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Crystal Palace",
       "away": "Bournemouth"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Fulham",
       "away": "Arsenal"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Man Utd",
       "away": "Sunderland"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Newcastle",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Aston Villa",
       "away": "Liverpool"
     },
     {
-      "date": "Wednesday 30 December",
+      "date": "Wednesday 30 December 2026",
       "home": "Ipswich",
       "away": "Chelsea"
     },
@@ -580,902 +545,902 @@
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Coventry",
       "away": "Everton"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Chelsea",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Hull",
       "away": "Arsenal"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Liverpool",
       "away": "Crystal Palace"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Man City",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Newcastle",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 16 January",
+      "date": "Saturday 16 January 2027",
       "home": "Aston Villa",
       "away": "Man Utd"
     },
     {
-      "date": "Sunday 17 January",
+      "date": "Sunday 17 January 2027",
       "home": "Bournemouth",
       "away": "Ipswich"
     },
     {
-      "date": "Sunday 17 January",
+      "date": "Sunday 17 January 2027",
       "home": "Spurs",
       "away": "Leeds"
     },
     {
-      "date": "Monday 18 January",
+      "date": "Monday 18 January 2027",
       "home": "Brentford",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 23 January",
+      "date": "Saturday 23 January 2027",
       "home": "Fulham",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 23 January",
+      "date": "Saturday 23 January 2027",
       "home": "Ipswich",
       "away": "Hull"
     },
     {
-      "date": "Saturday 23 January",
+      "date": "Saturday 23 January 2027",
       "home": "Arsenal",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 23 January",
+      "date": "Saturday 23 January 2027",
       "home": "Brighton",
       "away": "Man City"
     },
     {
-      "date": "Sunday 24 January",
+      "date": "Sunday 24 January 2027",
       "home": "Crystal Palace",
       "away": "Spurs"
     },
     {
-      "date": "Sunday 24 January",
+      "date": "Sunday 24 January 2027",
       "home": "Everton",
       "away": "Brentford"
     },
     {
-      "date": "Sunday 24 January",
+      "date": "Sunday 24 January 2027",
       "home": "Nott'm Forest",
       "away": "Bournemouth"
     },
     {
-      "date": "Sunday 24 January",
+      "date": "Sunday 24 January 2027",
       "home": "Sunderland",
       "away": "Coventry"
     },
     {
-      "date": "Sunday 24 January",
+      "date": "Sunday 24 January 2027",
       "home": "Man Utd",
       "away": "Liverpool"
     },
     {
-      "date": "Monday 25 January",
+      "date": "Monday 25 January 2027",
       "home": "Leeds",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 30 January",
+      "date": "Saturday 30 January 2027",
       "home": "Liverpool",
       "away": "Everton"
     },
     {
-      "date": "Saturday 30 January",
+      "date": "Saturday 30 January 2027",
       "home": "Aston Villa",
       "away": "Ipswich"
     },
     {
-      "date": "Saturday 30 January",
+      "date": "Saturday 30 January 2027",
       "home": "Newcastle",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 30 January",
+      "date": "Saturday 30 January 2027",
       "home": "Chelsea",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Sunday 31 January",
+      "date": "Sunday 31 January 2027",
       "home": "Bournemouth",
       "away": "Fulham"
     },
     {
-      "date": "Sunday 31 January",
+      "date": "Sunday 31 January 2027",
       "home": "Coventry",
       "away": "Leeds"
     },
     {
-      "date": "Sunday 31 January",
+      "date": "Sunday 31 January 2027",
       "home": "Hull",
       "away": "Crystal Palace"
     },
     {
-      "date": "Sunday 31 January",
+      "date": "Sunday 31 January 2027",
       "home": "Spurs",
       "away": "Sunderland"
     },
     {
-      "date": "Sunday 31 January",
+      "date": "Sunday 31 January 2027",
       "home": "Man City",
       "away": "Arsenal"
     },
     {
-      "date": "Monday 1 February",
+      "date": "Monday 1 February 2027",
       "home": "Brentford",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Arsenal",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Brighton",
       "away": "Hull"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Crystal Palace",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Everton",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Fulham",
       "away": "Man City"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Ipswich",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Leeds",
       "away": "Bournemouth"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Man Utd",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Nott'm Forest",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 6 February",
+      "date": "Saturday 6 February 2027",
       "home": "Sunderland",
       "away": "Aston Villa"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Aston Villa",
       "away": "Bournemouth"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Coventry",
       "away": "Liverpool"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Crystal Palace",
       "away": "Brentford"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Everton",
       "away": "Leeds"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Fulham",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Hull",
       "away": "Sunderland"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Ipswich",
       "away": "Arsenal"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Man Utd",
       "away": "Brighton"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Newcastle",
       "away": "Chelsea"
     },
     {
-      "date": "Wednesday 10 February",
+      "date": "Wednesday 10 February 2027",
       "home": "Spurs",
       "away": "Man City"
     },
     {
-      "date": "Saturday 20 February",
-      "home": "Bournemouth",
-      "away": "Crystal Palace"
-    },
-    {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Arsenal",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
+      "home": "Bournemouth",
+      "away": "Crystal Palace"
+    },
+    {
+      "date": "Saturday 20 February 2027",
       "home": "Brentford",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Brighton",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Chelsea",
       "away": "Ipswich"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Leeds",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Liverpool",
       "away": "Hull"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Man City",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Nott'm Forest",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 20 February",
+      "date": "Saturday 20 February 2027",
       "home": "Sunderland",
       "away": "Everton"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Aston Villa",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Coventry",
       "away": "Bournemouth"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Crystal Palace",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Everton",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Fulham",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Hull",
       "away": "Man City"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Ipswich",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Man Utd",
       "away": "Arsenal"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Newcastle",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 27 February",
+      "date": "Saturday 27 February 2027",
       "home": "Spurs",
       "away": "Liverpool"
     },
     {
-      "date": "Wednesday 3 March",
-      "home": "Bournemouth",
-      "away": "Spurs"
-    },
-    {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Arsenal",
       "away": "Crystal Palace"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
+      "home": "Bournemouth",
+      "away": "Spurs"
+    },
+    {
+      "date": "Wednesday 3 March 2027",
       "home": "Brentford",
       "away": "Ipswich"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Brighton",
       "away": "Fulham"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Chelsea",
       "away": "Coventry"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Leeds",
       "away": "Hull"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Liverpool",
       "away": "Aston Villa"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Man City",
       "away": "Everton"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Nott'm Forest",
       "away": "Newcastle"
     },
     {
-      "date": "Wednesday 3 March",
+      "date": "Wednesday 3 March 2027",
       "home": "Sunderland",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 13 March",
-      "home": "Bournemouth",
-      "away": "Newcastle"
-    },
-    {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Aston Villa",
       "away": "Hull"
     },
     {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
+      "home": "Bournemouth",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Saturday 13 March 2027",
       "home": "Chelsea",
       "away": "Arsenal"
     },
     {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Coventry",
       "away": "Man City"
     },
     {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Crystal Palace",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Leeds",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Liverpool",
       "away": "Ipswich"
     },
     {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Man Utd",
       "away": "Everton"
     },
     {
-      "date": "Saturday 13 March",
-      "home": "Sunderland",
-      "away": "Brentford"
-    },
-    {
-      "date": "Saturday 13 March",
+      "date": "Saturday 13 March 2027",
       "home": "Spurs",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 13 March 2027",
+      "home": "Sunderland",
+      "away": "Brentford"
+    },
+    {
+      "date": "Saturday 20 March 2027",
       "home": "Arsenal",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Brentford",
       "away": "Bournemouth"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Brighton",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Everton",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Fulham",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Hull",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Ipswich",
       "away": "Crystal Palace"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Man City",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Newcastle",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 20 March",
+      "date": "Saturday 20 March 2027",
       "home": "Nott'm Forest",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
+      "home": "Aston Villa",
+      "away": "Brighton"
+    },
+    {
+      "date": "Saturday 10 April 2027",
       "home": "Bournemouth",
       "away": "Man City"
     },
     {
-      "date": "Saturday 10 April",
-      "home": "Aston Villa",
-      "away": "Brighton"
-    },
-    {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Chelsea",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Coventry",
       "away": "Arsenal"
     },
     {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Crystal Palace",
       "away": "Everton"
     },
     {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Leeds",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Liverpool",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Man Utd",
       "away": "Hull"
     },
     {
-      "date": "Saturday 10 April",
-      "home": "Sunderland",
-      "away": "Ipswich"
-    },
-    {
-      "date": "Saturday 10 April",
+      "date": "Saturday 10 April 2027",
       "home": "Spurs",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 10 April 2027",
+      "home": "Sunderland",
+      "away": "Ipswich"
+    },
+    {
+      "date": "Saturday 17 April 2027",
       "home": "Arsenal",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Brentford",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Brighton",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Everton",
       "away": "Bournemouth"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Fulham",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Hull",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Ipswich",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Man City",
       "away": "Crystal Palace"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Newcastle",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 17 April",
+      "date": "Saturday 17 April 2027",
       "home": "Nott'm Forest",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 24 April",
-      "home": "Bournemouth",
-      "away": "Arsenal"
-    },
-    {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Aston Villa",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
+      "home": "Bournemouth",
+      "away": "Arsenal"
+    },
+    {
+      "date": "Saturday 24 April 2027",
       "home": "Brentford",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Chelsea",
       "away": "Man City"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Everton",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Leeds",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Man Utd",
       "away": "Crystal Palace"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Newcastle",
       "away": "Ipswich"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Nott'm Forest",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 24 April",
+      "date": "Saturday 24 April 2027",
       "home": "Spurs",
       "away": "Hull"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Arsenal",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Brighton",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Coventry",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Crystal Palace",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Fulham",
       "away": "Everton"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Hull",
       "away": "Bournemouth"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Ipswich",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Liverpool",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Man City",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 1 May",
+      "date": "Saturday 1 May 2027",
       "home": "Sunderland",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Bournemouth",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Brentford",
       "away": "Aston Villa"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Brighton",
       "away": "Sunderland"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Everton",
       "away": "Hull"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Fulham",
       "away": "Ipswich"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Leeds",
       "away": "Arsenal"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Man City",
       "away": "Liverpool"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Newcastle",
       "away": "Coventry"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Nott'm Forest",
       "away": "Crystal Palace"
     },
     {
-      "date": "Saturday 8 May",
+      "date": "Saturday 8 May 2027",
       "home": "Spurs",
       "away": "Chelsea"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Arsenal",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Aston Villa",
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Chelsea",
       "away": "Everton"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Coventry",
       "away": "Spurs"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Crystal Palace",
       "away": "Brighton"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Hull",
       "away": "Fulham"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Ipswich",
       "away": "Man City"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Liverpool",
       "away": "Brentford"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Man Utd",
       "away": "Leeds"
     },
     {
-      "date": "Saturday 15 May",
+      "date": "Saturday 15 May 2027",
       "home": "Sunderland",
       "away": "Bournemouth"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Bournemouth",
       "away": "Chelsea"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Brentford",
       "away": "Hull"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Brighton",
       "away": "Liverpool"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Everton",
       "away": "Arsenal"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Fulham",
       "away": "Coventry"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Leeds",
       "away": "Sunderland"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Man City",
       "away": "Aston Villa"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Newcastle",
       "away": "Crystal Palace"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Nott'm Forest",
       "away": "Ipswich"
     },
     {
-      "date": "Sunday 23 May",
+      "date": "Sunday 23 May 2027",
       "home": "Spurs",
       "away": "Man Utd"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Arsenal",
       "away": "Brighton"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Aston Villa",
       "away": "Spurs"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Chelsea",
       "away": "Brentford"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Coventry",
       "away": "Nott'm Forest"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Crystal Palace",
       "away": "Leeds"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Hull",
       "away": "Newcastle"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Ipswich",
       "away": "Everton"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Liverpool",
       "away": "Bournemouth"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Man Utd",
       "away": "Fulham"
     },
     {
-      "date": "Sunday 30 May",
+      "date": "Sunday 30 May 2027",
       "home": "Sunderland",
       "away": "Man City"
     }
