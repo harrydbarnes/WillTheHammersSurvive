@@ -1,199 +1,149 @@
 {
-  "updated": "2026-12-16T04:07:53.580820+00:00",
+  "updated": "2026-12-22T16:29:39.734337+00:00",
   "source": "Open Matchday",
   "teams": [
     {
       "name": "Arsenal",
-      "played": 15,
-      "points": 34,
-      "gd": 13,
-      "gf": 25
+      "played": 16,
+      "points": 37,
+      "gd": 14,
+      "gf": 28
     },
     {
       "name": "Man City",
-      "played": 15,
-      "points": 28,
-      "gd": 10,
-      "gf": 30
+      "played": 16,
+      "points": 31,
+      "gd": 11,
+      "gf": 32
     },
     {
       "name": "Brighton",
-      "played": 15,
-      "points": 27,
-      "gd": 17,
-      "gf": 28
+      "played": 16,
+      "points": 30,
+      "gd": 21,
+      "gf": 32
     },
     {
       "name": "Liverpool",
-      "played": 15,
-      "points": 26,
-      "gd": 6,
-      "gf": 21
-    },
-    {
-      "name": "Brentford",
-      "played": 15,
-      "points": 25,
-      "gd": 15,
-      "gf": 28
-    },
-    {
-      "name": "Hull",
-      "played": 15,
-      "points": 24,
+      "played": 16,
+      "points": 29,
       "gd": 7,
-      "gf": 21
+      "gf": 23
     },
     {
       "name": "Leeds",
-      "played": 15,
-      "points": 24,
-      "gd": 7,
-      "gf": 19
+      "played": 16,
+      "points": 27,
+      "gd": 10,
+      "gf": 22
     },
     {
-      "name": "Chelsea",
-      "played": 15,
-      "points": 23,
-      "gd": 3,
-      "gf": 30
+      "name": "Brentford",
+      "played": 16,
+      "points": 25,
+      "gd": 12,
+      "gf": 29
     },
     {
       "name": "Aston Villa",
-      "played": 15,
-      "points": 22,
-      "gd": 4,
-      "gf": 27
+      "played": 16,
+      "points": 25,
+      "gd": 6,
+      "gf": 29
     },
     {
       "name": "Newcastle",
-      "played": 15,
-      "points": 22,
+      "played": 16,
+      "points": 25,
+      "gd": 4,
+      "gf": 25
+    },
+    {
+      "name": "Hull",
+      "played": 16,
+      "points": 24,
+      "gd": 6,
+      "gf": 22
+    },
+    {
+      "name": "Chelsea",
+      "played": 16,
+      "points": 23,
       "gd": 1,
-      "gf": 21
+      "gf": 30
     },
     {
       "name": "Bournemouth",
-      "played": 15,
-      "points": 22,
+      "played": 16,
+      "points": 23,
       "gd": 0,
-      "gf": 21
+      "gf": 22
     },
     {
       "name": "Spurs",
-      "played": 15,
+      "played": 16,
       "points": 20,
-      "gd": 1,
-      "gf": 16
+      "gd": 0,
+      "gf": 17
     },
     {
-      "name": "Everton",
-      "played": 15,
+      "name": "Nott'm Forest",
+      "played": 16,
       "points": 18,
       "gd": -4,
       "gf": 17
     },
     {
-      "name": "Nott'm Forest",
-      "played": 15,
-      "points": 15,
+      "name": "Everton",
+      "played": 16,
+      "points": 18,
       "gd": -5,
-      "gf": 15
+      "gf": 18
     },
     {
       "name": "Coventry",
-      "played": 15,
-      "points": 15,
+      "played": 16,
+      "points": 16,
       "gd": -17,
-      "gf": 16
-    },
-    {
-      "name": "Fulham",
-      "played": 15,
-      "points": 13,
-      "gd": -5,
-      "gf": 15
+      "gf": 17
     },
     {
       "name": "Sunderland",
-      "played": 15,
-      "points": 13,
+      "played": 16,
+      "points": 14,
       "gd": -11,
-      "gf": 12
+      "gf": 14
+    },
+    {
+      "name": "Fulham",
+      "played": 16,
+      "points": 13,
+      "gd": -8,
+      "gf": 15
+    },
+    {
+      "name": "Crystal Palace",
+      "played": 16,
+      "points": 12,
+      "gd": -16,
+      "gf": 22
     },
     {
       "name": "Ipswich",
-      "played": 15,
+      "played": 16,
       "points": 12,
-      "gd": -13,
+      "gd": -17,
       "gf": 18
     },
     {
       "name": "Man Utd",
-      "played": 15,
+      "played": 16,
       "points": 11,
-      "gd": -13,
-      "gf": 19
-    },
-    {
-      "name": "Crystal Palace",
-      "played": 15,
-      "points": 11,
-      "gd": -16,
-      "gf": 20
+      "gd": -14,
+      "gf": 21
     }
   ],
   "fixtures": [
-    {
-      "date": "Saturday 19 December 2026",
-      "home": "Brentford",
-      "away": "Newcastle"
-    },
-    {
-      "date": "Saturday 19 December 2026",
-      "home": "Bournemouth",
-      "away": "Coventry"
-    },
-    {
-      "date": "Saturday 19 December 2026",
-      "home": "Leeds",
-      "away": "Fulham"
-    },
-    {
-      "date": "Saturday 19 December 2026",
-      "home": "Man City",
-      "away": "Hull"
-    },
-    {
-      "date": "Saturday 19 December 2026",
-      "home": "Liverpool",
-      "away": "Spurs"
-    },
-    {
-      "date": "Sunday 20 December 2026",
-      "home": "Brighton",
-      "away": "Ipswich"
-    },
-    {
-      "date": "Sunday 20 December 2026",
-      "home": "Nott'm Forest",
-      "away": "Everton"
-    },
-    {
-      "date": "Sunday 20 December 2026",
-      "home": "Sunderland",
-      "away": "Crystal Palace"
-    },
-    {
-      "date": "Sunday 20 December 2026",
-      "home": "Arsenal",
-      "away": "Man Utd"
-    },
-    {
-      "date": "Monday 21 December 2026",
-      "home": "Chelsea",
-      "away": "Aston Villa"
-    },
     {
       "date": "Saturday 26 December 2026",
       "home": "Aston Villa",
