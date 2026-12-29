@@ -1,199 +1,149 @@
 {
-  "updated": "2026-12-22T16:29:39.734337+00:00",
+  "updated": "2026-12-29T16:57:32.215334+00:00",
   "source": "Open Matchday",
   "teams": [
     {
       "name": "Arsenal",
-      "played": 16,
-      "points": 37,
+      "played": 17,
+      "points": 38,
       "gd": 14,
-      "gf": 28
+      "gf": 29
     },
     {
       "name": "Man City",
-      "played": 16,
-      "points": 31,
-      "gd": 11,
-      "gf": 32
+      "played": 17,
+      "points": 34,
+      "gd": 12,
+      "gf": 34
     },
     {
       "name": "Brighton",
-      "played": 16,
-      "points": 30,
-      "gd": 21,
-      "gf": 32
+      "played": 17,
+      "points": 33,
+      "gd": 25,
+      "gf": 36
     },
     {
       "name": "Liverpool",
-      "played": 16,
-      "points": 29,
+      "played": 17,
+      "points": 30,
       "gd": 7,
-      "gf": 23
+      "gf": 24
+    },
+    {
+      "name": "Aston Villa",
+      "played": 17,
+      "points": 28,
+      "gd": 8,
+      "gf": 31
     },
     {
       "name": "Leeds",
-      "played": 16,
+      "played": 17,
       "points": 27,
-      "gd": 10,
+      "gd": 8,
       "gf": 22
     },
     {
       "name": "Brentford",
-      "played": 16,
-      "points": 25,
+      "played": 17,
+      "points": 26,
       "gd": 12,
       "gf": 29
     },
     {
-      "name": "Aston Villa",
-      "played": 16,
-      "points": 25,
-      "gd": 6,
-      "gf": 29
-    },
-    {
-      "name": "Newcastle",
-      "played": 16,
-      "points": 25,
-      "gd": 4,
-      "gf": 25
+      "name": "Chelsea",
+      "played": 17,
+      "points": 26,
+      "gd": 3,
+      "gf": 33
     },
     {
       "name": "Hull",
-      "played": 16,
-      "points": 24,
+      "played": 17,
+      "points": 25,
       "gd": 6,
-      "gf": 22
+      "gf": 23
     },
     {
-      "name": "Chelsea",
-      "played": 16,
-      "points": 23,
-      "gd": 1,
-      "gf": 30
-    },
-    {
-      "name": "Bournemouth",
-      "played": 16,
-      "points": 23,
-      "gd": 0,
-      "gf": 22
+      "name": "Newcastle",
+      "played": 17,
+      "points": 25,
+      "gd": 3,
+      "gf": 26
     },
     {
       "name": "Spurs",
-      "played": 16,
-      "points": 20,
-      "gd": 0,
-      "gf": 17
+      "played": 17,
+      "points": 23,
+      "gd": 1,
+      "gf": 18
+    },
+    {
+      "name": "Bournemouth",
+      "played": 17,
+      "points": 23,
+      "gd": -1,
+      "gf": 22
     },
     {
       "name": "Nott'm Forest",
-      "played": 16,
+      "played": 17,
       "points": 18,
-      "gd": -4,
+      "gd": -6,
       "gf": 17
     },
     {
       "name": "Everton",
-      "played": 16,
+      "played": 17,
       "points": 18,
-      "gd": -5,
+      "gd": -7,
       "gf": 18
     },
     {
-      "name": "Coventry",
-      "played": 16,
-      "points": 16,
-      "gd": -17,
-      "gf": 17
-    },
-    {
       "name": "Sunderland",
-      "played": 16,
-      "points": 14,
-      "gd": -11,
-      "gf": 14
+      "played": 17,
+      "points": 17,
+      "gd": -9,
+      "gf": 16
     },
     {
-      "name": "Fulham",
-      "played": 16,
-      "points": 13,
-      "gd": -8,
-      "gf": 15
-    },
-    {
-      "name": "Crystal Palace",
-      "played": 16,
-      "points": 12,
-      "gd": -16,
-      "gf": 22
-    },
-    {
-      "name": "Ipswich",
-      "played": 16,
-      "points": 12,
-      "gd": -17,
+      "name": "Coventry",
+      "played": 17,
+      "points": 16,
+      "gd": -19,
       "gf": 18
     },
     {
       "name": "Man Utd",
-      "played": 16,
-      "points": 11,
-      "gd": -14,
-      "gf": 21
+      "played": 17,
+      "points": 14,
+      "gd": -12,
+      "gf": 23
+    },
+    {
+      "name": "Fulham",
+      "played": 17,
+      "points": 13,
+      "gd": -12,
+      "gf": 15
+    },
+    {
+      "name": "Crystal Palace",
+      "played": 17,
+      "points": 13,
+      "gd": -16,
+      "gf": 23
+    },
+    {
+      "name": "Ipswich",
+      "played": 17,
+      "points": 13,
+      "gd": -17,
+      "gf": 18
     }
   ],
   "fixtures": [
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Aston Villa",
-      "away": "Leeds"
-    },
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Everton",
-      "away": "Sunderland"
-    },
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Fulham",
-      "away": "Brighton"
-    },
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Ipswich",
-      "away": "Brentford"
-    },
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Spurs",
-      "away": "Bournemouth"
-    },
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Hull",
-      "away": "Liverpool"
-    },
-    {
-      "date": "Saturday 26 December 2026",
-      "home": "Newcastle",
-      "away": "Man City"
-    },
-    {
-      "date": "Sunday 27 December 2026",
-      "home": "Coventry",
-      "away": "Chelsea"
-    },
-    {
-      "date": "Sunday 27 December 2026",
-      "home": "Man Utd",
-      "away": "Nott'm Forest"
-    },
-    {
-      "date": "Sunday 27 December 2026",
-      "home": "Crystal Palace",
-      "away": "Arsenal"
-    },
     {
       "date": "Tuesday 29 December 2026",
       "home": "Hull",
@@ -495,9 +445,14 @@
       "away": "Man Utd"
     },
     {
+      "date": "Friday 5 February 2027",
+      "home": "Leeds",
+      "away": "Bournemouth"
+    },
+    {
       "date": "Saturday 6 February 2027",
-      "home": "Arsenal",
-      "away": "Liverpool"
+      "home": "Ipswich",
+      "away": "Spurs"
     },
     {
       "date": "Saturday 6 February 2027",
@@ -511,31 +466,6 @@
     },
     {
       "date": "Saturday 6 February 2027",
-      "home": "Everton",
-      "away": "Newcastle"
-    },
-    {
-      "date": "Saturday 6 February 2027",
-      "home": "Fulham",
-      "away": "Man City"
-    },
-    {
-      "date": "Saturday 6 February 2027",
-      "home": "Ipswich",
-      "away": "Spurs"
-    },
-    {
-      "date": "Saturday 6 February 2027",
-      "home": "Leeds",
-      "away": "Bournemouth"
-    },
-    {
-      "date": "Saturday 6 February 2027",
-      "home": "Man Utd",
-      "away": "Chelsea"
-    },
-    {
-      "date": "Saturday 6 February 2027",
       "home": "Nott'm Forest",
       "away": "Brentford"
     },
@@ -545,19 +475,49 @@
       "away": "Aston Villa"
     },
     {
-      "date": "Wednesday 10 February 2027",
+      "date": "Saturday 6 February 2027",
+      "home": "Man Utd",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Sunday 7 February 2027",
+      "home": "Everton",
+      "away": "Newcastle"
+    },
+    {
+      "date": "Sunday 7 February 2027",
+      "home": "Fulham",
+      "away": "Man City"
+    },
+    {
+      "date": "Sunday 7 February 2027",
+      "home": "Arsenal",
+      "away": "Liverpool"
+    },
+    {
+      "date": "Tuesday 9 February 2027",
       "home": "Aston Villa",
       "away": "Bournemouth"
+    },
+    {
+      "date": "Tuesday 9 February 2027",
+      "home": "Crystal Palace",
+      "away": "Brentford"
+    },
+    {
+      "date": "Tuesday 9 February 2027",
+      "home": "Hull",
+      "away": "Sunderland"
+    },
+    {
+      "date": "Tuesday 9 February 2027",
+      "home": "Man Utd",
+      "away": "Brighton"
     },
     {
       "date": "Wednesday 10 February 2027",
       "home": "Coventry",
       "away": "Liverpool"
-    },
-    {
-      "date": "Wednesday 10 February 2027",
-      "home": "Crystal Palace",
-      "away": "Brentford"
     },
     {
       "date": "Wednesday 10 February 2027",
@@ -571,21 +531,6 @@
     },
     {
       "date": "Wednesday 10 February 2027",
-      "home": "Hull",
-      "away": "Sunderland"
-    },
-    {
-      "date": "Wednesday 10 February 2027",
-      "home": "Ipswich",
-      "away": "Arsenal"
-    },
-    {
-      "date": "Wednesday 10 February 2027",
-      "home": "Man Utd",
-      "away": "Brighton"
-    },
-    {
-      "date": "Wednesday 10 February 2027",
       "home": "Newcastle",
       "away": "Chelsea"
     },
@@ -593,6 +538,11 @@
       "date": "Wednesday 10 February 2027",
       "home": "Spurs",
       "away": "Man City"
+    },
+    {
+      "date": "Thursday 11 February 2027",
+      "home": "Ipswich",
+      "away": "Arsenal"
     },
     {
       "date": "Saturday 20 February 2027",
@@ -611,11 +561,6 @@
     },
     {
       "date": "Saturday 20 February 2027",
-      "home": "Brighton",
-      "away": "Spurs"
-    },
-    {
-      "date": "Saturday 20 February 2027",
       "home": "Chelsea",
       "away": "Ipswich"
     },
@@ -626,8 +571,8 @@
     },
     {
       "date": "Saturday 20 February 2027",
-      "home": "Liverpool",
-      "away": "Hull"
+      "home": "Sunderland",
+      "away": "Everton"
     },
     {
       "date": "Saturday 20 February 2027",
@@ -635,19 +580,29 @@
       "away": "Newcastle"
     },
     {
-      "date": "Saturday 20 February 2027",
+      "date": "Sunday 21 February 2027",
+      "home": "Liverpool",
+      "away": "Hull"
+    },
+    {
+      "date": "Sunday 21 February 2027",
       "home": "Nott'm Forest",
       "away": "Man Utd"
     },
     {
-      "date": "Saturday 20 February 2027",
-      "home": "Sunderland",
-      "away": "Everton"
+      "date": "Monday 22 February 2027",
+      "home": "Brighton",
+      "away": "Spurs"
+    },
+    {
+      "date": "Friday 26 February 2027",
+      "home": "Fulham",
+      "away": "Leeds"
     },
     {
       "date": "Saturday 27 February 2027",
-      "home": "Aston Villa",
-      "away": "Chelsea"
+      "home": "Hull",
+      "away": "Man City"
     },
     {
       "date": "Saturday 27 February 2027",
@@ -666,23 +621,8 @@
     },
     {
       "date": "Saturday 27 February 2027",
-      "home": "Fulham",
-      "away": "Leeds"
-    },
-    {
-      "date": "Saturday 27 February 2027",
-      "home": "Hull",
-      "away": "Man City"
-    },
-    {
-      "date": "Saturday 27 February 2027",
       "home": "Ipswich",
       "away": "Brighton"
-    },
-    {
-      "date": "Saturday 27 February 2027",
-      "home": "Man Utd",
-      "away": "Arsenal"
     },
     {
       "date": "Saturday 27 February 2027",
@@ -693,6 +633,16 @@
       "date": "Saturday 27 February 2027",
       "home": "Spurs",
       "away": "Liverpool"
+    },
+    {
+      "date": "Sunday 28 February 2027",
+      "home": "Aston Villa",
+      "away": "Chelsea"
+    },
+    {
+      "date": "Sunday 28 February 2027",
+      "home": "Man Utd",
+      "away": "Arsenal"
     },
     {
       "date": "Wednesday 3 March 2027",
